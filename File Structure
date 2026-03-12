@@ -1,0 +1,15 @@
+
+src/
+├── assets/
+├── components/
+│   ├── ProductCard.jsx   ← create this
+│   └── CartPanel.jsx     ← create this
+├── features/
+│   └── cart/
+│       └── cartSlice.js  ← create this
+├── store/
+│   └── index.js          ← create this
+├── App.jsx               ← replace code
+├── App.css
+├── main.jsx
+└── index.css
